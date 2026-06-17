@@ -1,132 +1,158 @@
+# Hi there 👋, I'm Krishna Dhamdhere
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hey,%20I'm%20Ridhesh%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20CS%20Engineering%20Student&descAlignY=58&descColor=a78bfa&animation=fadeIn" width="100%" />
-<br/>
-<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:9333EA&height=220&section=header&text=Krishna%20Dhamdhere&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" />
+
+### 🚀 Computer Science Enthusiast | Full-Stack Developer | AI & Data Science Learner
+
 </div>
 
-🧑‍💻 About Me
-javascriptconst ridhesh = {
-  education:   "B.E. Computer Science Engineering @ DES, Pune  |  CGPA: 8.55",
-  currentRole: "MERN Stack Intern @ UpToSkills (Mar–Jun 2026)",
-  prevRole:    "MERN Stack Intern @ Amdox Technologies (Jan–Mar 2026)",
-  interests:   ["Full-Stack Dev", "AI/ML", "Game Dev (Unity → Unreal Engine)"],
-  learning:    ["DSA", "TypeScript", "Next.js", "System Design"],
-  funFact:     "I trace algorithms on paper before I code them 📝"
+---
+
+## 👨‍💻 About Me
+
+```javascript
+const krishna = {
+    location: "Pune, Maharashtra, India",
+    role: "Computer Science Student & Developer",
+    interests: [
+        "Full Stack Development",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Science",
+        "Cloud Computing"
+    ],
+    currentlyLearning: [
+        "DSA",
+        "System Design",
+        "React",
+        "Node.js",
+        "AI Applications"
+    ],
+    goal: "Building impactful software solutions through technology"
 };
+```
 
-🛠️ Tech Stack & Skills
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+
+### 🌐 Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+
+### ⚙️ Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
+![Express](https://img.shields.io/badge/Express-black?style=for-the-badge\&logo=express\&logoColor=white)
+
+### 🗄️ Database
+
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge\&logo=mysql\&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
+
+### 🔧 Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge\&logo=github\&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🏏 Cricket Performance Analytics
+
+* Data Science & Big Data Analytics Project
+* Cricket player performance metrics analysis
+* Predictive analytics and visualization
+* Statistical insights from match datasets
+
+### 🤖 AI & Machine Learning Projects
+
+* Classification and Prediction Models
+* Data Visualization Dashboards
+* Exploratory Data Analysis
+* Model Evaluation & Optimization
+
+### 🌐 Full Stack Web Applications
+
+* MERN Stack Projects
+* Authentication Systems
+* REST APIs
+* Responsive UI/UX Design
+
+---
+
+## 📈 Learning Journey
+
+```text
+2024 ─────────────────────────────────────────────► 2026
+
+[Web Development]
+         ↓
+[Full Stack Development]
+         ↓
+[Data Science & Analytics]
+         ↓
+[Machine Learning & AI]
+         ↓
+[Advanced System Design]
+```
+
+---
+
+## 📊 GitHub Stats
+
 <div align="center">
-🌐 Frontend
-Show Image
-Show Image
-Show Image
-Show Image
-⚙️ Backend
-Show Image
-Show Image
-Show Image
-🗄️ Database & DevOps
-Show Image
-Show Image
-Show Image
-Show Image
-🤖 AI / ML
-Show Image
-Show Image
-Show Image
-Show Image
-🔧 Tools
-Show Image
-Show Image
-Show Image
-Show Image
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Heritage-heaven&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heritage-heaven&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </div>
 
-🚀 Featured Projects
-🔍 AI-Powered Deepfake Detection
+---
 
-Cyber Fraud Prevention using Deep Learning
+## 🔥 GitHub Streak
 
-
-Trained on DF40 and FaceForensics++ datasets
-Models: ResNet50 + EfficientNet-B0 ensemble
-Aimed at real-world cyber fraud detection
-📄 Research paper in progress (IEEE/Springer target)
-
-
-🛡️ HOD-YOLO — Harmful Object Detection
-
-Real-time threat detection in live video streams
-
-
-Powered by YOLOv8 for frame-level object detection
-Detects harmful objects in live/CCTV streams
-Published as an IEEE-format research paper
-
-
-🌱 Plant Leaf Disease Detection
-
-Smart Agriculture with Explainable AI
-
-
-EfficientNetB3 backbone for disease classification
-Grad-CAM visualizations for model interpretability
-Treatment recommendation system integrated
-Focused on tomato leaf diseases
-
-
-🏠 Worker–User Portal
-
-Connecting households with skilled workers
-
-
-Flask + React + MySQL + Docker stack
-Real-time chat via WebSockets
-Role-based subdomain routing for workers vs users
-Full authentication & booking workflow
-
-
-☁️ Smart Campus Air Quality Monitor
-
-IoT Simulation on AWS (No Hardware Required)
-
-
-Python-based sensor simulation feeding AWS Lambda
-Data stored in DynamoDB, alerts via SNS
-Real-time Chart.js dashboard
-Cloud Computing academic project
-
-
-📈 My Learning Journey
-2024 ──────────────────────────────────────────────────────────────────► 2026
-  │                                                                         │
-  ▼                                                                         ▼
-[Flask + React]  →  [MERN Stack]  →  [AI/ML Projects]  →  [DSA + TypeScript]
- Worker Portal      Amdox Intern     Deepfake + YOLO       30-Day Roadmap 🔥
-🗺️ Current 30-Day Roadmap
-
- JavaScript Fundamentals (deep dive)
- Data Structures & Algorithms
- Node.js / Express — backend from scratch
- React — rebuild without AI assistance
- AI Integration in full-stack apps
-
-
-💡 "Earlier I relied on AI-generated code. Now I write every line myself and understand it."
-
-
-📊 GitHub Stats
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Ridhesh927&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ridhesh927&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=ffffff" height="165" />
-<br/>
-Show Image
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Heritage-heaven&theme=tokyonight&hide_border=true"/>
+
 </div>
 
-🤝 Let's Connect
+---
+
+## 🎯 Current Goals
+
+* Master Data Structures & Algorithms
+* Build Production-Ready MERN Applications
+* Explore AI & Machine Learning
+* Publish Research Work
+* Contribute to Open Source Projects
+
+---
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)](https://github.com/Heritage-heaven)
+
+---
+
 <div align="center">
-</div>
-<br/>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" width="100%" />
+
+### ⭐ "Code. Learn. Build. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:7C3AED,100:4F46E5&height=120&section=footer"/>
+
 </div>
